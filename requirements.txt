@@ -1,0 +1,5 @@
+pyspark>=4.0
+numpy
+pandas<3
+scipy
+pyarrow

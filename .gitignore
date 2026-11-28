@@ -1,0 +1,6 @@
+*.parquet
+client_data.parquet/
+synth_out*/
+profile.json
+__pycache__/
+.venv/
